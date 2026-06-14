@@ -1,0 +1,4 @@
+interface:
+  display_name: "高考志愿填报顾问"
+  short_description: "辅助规划中国高考志愿填报方案"
+  default_prompt: "使用 $gaokao-volunteer-advisor 分析我的省份、分数、位次、选科和专业偏好，并生成一份冲稳保均衡的志愿方案。"
